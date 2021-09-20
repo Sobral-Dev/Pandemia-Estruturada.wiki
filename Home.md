@@ -1,0 +1,1 @@
+file:///C:/Users/Aldrik/Desktop/Banco%20de%20Dados/1%C2%B0%20Semestre%2027-08/API/slides/1.jpg
